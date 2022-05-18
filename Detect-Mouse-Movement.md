@@ -14,7 +14,7 @@
 
 # Detect-Mouse-Movement
 
-## Description
+## Description 
 
 Detecting the mouse movement of a target could be helpful in 2 different situations. 
 Finding out if they just came back to their PC 
